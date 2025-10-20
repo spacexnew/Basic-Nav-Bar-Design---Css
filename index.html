@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design A Nav Bar</title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+        :root{
+            --color:purple;
+            --seccolor:rgb(219, 233, 218);
+        }
+
+        body {
+            color: azure;
+            background-color: var(--seccolor)
+
+        }
+
+        .nav {
+            background-color: blueviolet;
+           
+
+        }
+
+        ul {
+
+            display: flex;
+            padding: 34px;
+            margin: 25px;
+        }
+        ul li{
+            list-style: none;
+            padding: 34px;
+            text-align: center;
+        }
+        ul li:first-child{
+            color: blue;
+            background-color: var(--seccolor);
+
+        }
+        ul li:nth-child(2){
+            background-color: blue;
+
+        }
+        ul li:nth-child(3){
+            background-color: yellowgreen;
+        }
+
+        ul li:nth-child(4){
+            background-color: aqua;
+        }
+       
+       
+       
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>Services</li>
+            <li>Projects</li>
+            <li>Hire Me</li>
+        </ul>
+    </div>
+</body>
+
+</html>
